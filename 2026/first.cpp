@@ -12,7 +12,7 @@
 using namespace std;
 
 void solve() {
-	ifstream f("./aoc2026/input.txt");
+	ifstream f("./2026/input.txt");
 
 	string inp;
 	map<int, int> mp;
